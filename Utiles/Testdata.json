@@ -1,0 +1,9 @@
+{
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "invalidusername": "standard_user",
+    "invalidpassword": "1234",
+    "firstname": "AKHILA",
+    "lastname": "ANIL",
+    "postalcode": "895623"
+}
